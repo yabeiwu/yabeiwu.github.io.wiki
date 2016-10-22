@@ -1,4 +1,5 @@
 ---
+#Basic Information  
 Department of Physics, Shanghai University  
 99 Shangda Road, Shanghai, 200444 China  
 Department of Physics, University at Buffalo, SUNY  
@@ -8,24 +9,24 @@ E-mail:yabeiwu@buffalo.edu (UB)
       
 Citizenship: China  
 
-Education Background:  
+#Education Background:  
 PhD: Physics, University at Buffalo, the State university of New York, 2015.09~  
 PhD: Condensed Matter Physics, Shanghai University, 2012.09~2015.09  
 B.Sc: Electronic Information Science and Technology, Shanghai University, 2008.08-2012.07  
 
-Research Experience:  
+#Research Experience:  
 Low dimensional materials, such as graphene, black/blue phosphorus, tin selenide, C5N1, layered structures, nanoribbons, nanotubes. The electronic, thermoelctric properties and the strain engineering of these materials based on first principles calculation.  
 
-Research Experience:  
+#Research Experience:  
 Low dimensional materials, such as graphene, black/blue phosphorus, tin selenide, C5N1, layered structures, nanoribbons, nanotubes. The electronic, thermoelctric properties and the strain engineering of these materials based on first principles calculation.  
 
-Awards:  
+#Awards:  
 2009 Excellent Student of Shanghai University  
 2009 The Second Class Scholarship of Shanghai University  
 2011 National Endeavor Fellowship  
 2012 Excellent Graduate of Shanghai Universiy  
 
-Domestic and international academic conferences:  
+#Domestic and international academic conferences:  
 1) 2013.07.10-2013.07.27, Nanjing University, Summer school for condensed matter physics and 2013 International Workshop of Emergent Electronic Materials and Device Physics.  
 2) 2013.09.12-2013.09.16, Xiamen Unversity, China Physical Society Fall Meeting.  
 3) 2014.06.10-2014.06.13, Shanghai University, 2014 International Workshop of Emergent Electronic Materials and Devices Physics.  
